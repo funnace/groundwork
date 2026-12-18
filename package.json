@@ -1,0 +1,33 @@
+{
+  "name": "groundwork",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "RAG ad creative generator: every claim in the ad is grounded in a real customer review.",
+  "scripts": {
+    "db:up": "docker compose up -d",
+    "ingest": "tsx src/ingest.ts",
+    "dev": "tsx src/server.ts",
+    "search": "tsx src/cli-search.ts",
+    "eval:retrieval": "tsx evals/retrieval.ts",
+    "eval:grounding": "tsx evals/grounding.ts",
+    "typecheck": "tsc --noEmit",
+    "generate": "tsx src/cli-generate.ts",
+    "test": "node --import tsx --test test/*.test.ts",
+    "check:llm": "tsx src/check-llm.ts"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@huggingface/transformers": "^4.3.2",
+    "dotenv": "^18.0.10",
+    "pg": "^8.23.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/pg": "^8.23.1",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2"
+  }
+}

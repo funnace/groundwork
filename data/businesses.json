@@ -1,0 +1,127 @@
+{
+  "_note": "All businesses, people, places and reviews here are fictional, written for this demo. Phone numbers use the reserved 555-01xx range.",
+  "businesses": [
+    {
+      "id": "bh",
+      "name": "Birchline Handyman",
+      "trade": "handyman",
+      "city": "Maple Hollow",
+      "phone": "(555) 010-0142",
+      "brand": { "primary": "#1f4d3a", "accent": "#e8b04b", "tone": "plain-spoken, neighbourly, no hype" },
+      "services": [
+        { "id": "bh-s1", "name": "Drywall repair", "text": "Drywall repair: patching holes, water-damaged panels and cracks, matched texture and paint-ready finish." },
+        { "id": "bh-s2", "name": "TV and shelf mounting", "text": "TV and shelf mounting: wall mounts on drywall, brick or plaster, cables hidden in the wall, floating shelves." },
+        { "id": "bh-s3", "name": "Door repair and install", "text": "Door repair and installation: sticking or sagging doors, new interior and storm doors, locks and hardware." },
+        { "id": "bh-s4", "name": "Small plumbing", "text": "Small plumbing jobs: leaky faucets, running toilets, garbage disposal swaps, new fixtures." },
+        { "id": "bh-s5", "name": "Honey-do list day", "text": "Honey-do list day: book a full day and we work down your list of small jobs, one flat day rate." },
+        { "id": "bh-s6", "name": "Deck and fence repair", "text": "Deck and fence repair: loose boards, rotten posts, gate fixes, railing repair and sealing." }
+      ],
+      "reviews": [
+        { "id": "bh-r01", "author": "Denise P.", "rating": 5, "date": "2026-09-02", "text": "Called on a Tuesday morning about a hole in the drywall from a doorknob and Marco was here that same afternoon. You honestly cannot tell where the patch is." },
+        { "id": "bh-r02", "author": "Gary T.", "rating": 5, "date": "2026-08-21", "text": "Mounted our 75 inch TV over the brick fireplace and hid every cable. Showed up exactly at 9 like he said. Price was what he quoted, not a dollar more." },
+        { "id": "bh-r03", "author": "Priya S.", "rating": 5, "date": "2026-07-30", "text": "I had a list of eleven little things I had been putting off for a year. Booked the honey-do day and they finished all eleven before 4pm. Best money I've spent on the house." },
+        { "id": "bh-r04", "author": "Tom W.", "rating": 4, "date": "2026-07-12", "text": "Good work on the back door that kept sticking. Took a second visit because the new hinges had to be ordered, but they didn't charge for the second trip." },
+        { "id": "bh-r05", "author": "Laura M.", "rating": 5, "date": "2026-10-04", "text": "Our toilet had been running for weeks. Fixed in twenty minutes and he explained what the flapper was doing so I could fix it myself next time." },
+        { "id": "bh-r06", "author": "Kevin O.", "rating": 5, "date": "2026-06-18", "text": "They put down drop cloths everywhere and vacuumed when done. Cleaner than before they came in. Rare for contractors." },
+        { "id": "bh-r07", "author": "Angela R.", "rating": 3, "date": "2026-05-27", "text": "Work on the fence was fine but scheduling took almost two weeks to get on the calendar. Once here, quick and friendly." },
+        { "id": "bh-r08", "author": "Mike D.", "rating": 5, "date": "2026-09-15", "text": "Water damage under the bathroom window, rotten drywall. They cut it out, dried it, replaced it and matched the orange peel texture perfectly." },
+        { "id": "bh-r09", "author": "Sharon K.", "rating": 5, "date": "2026-08-03", "text": "As a widow living alone I worry about who comes into my house. Marco was respectful, texted a photo of himself before arriving and wore shoe covers." },
+        { "id": "bh-r10", "author": "Brian L.", "rating": 5, "date": "2026-10-11", "text": "Swapped my garbage disposal same day I called. Fair price, no upsell, and he hauled the old one away." },
+        { "id": "bh-r11", "author": "Nina V.", "rating": 4, "date": "2026-04-22", "text": "Floating shelves look great and are rock solid. Would have liked a written quote before he started, but the final bill was reasonable." },
+        { "id": "bh-r12", "author": "Carlos G.", "rating": 5, "date": "2026-09-28", "text": "Three rotten deck boards and a wobbly railing. Done in one morning, sealed, and he showed me two more boards to watch next year instead of trying to sell me a new deck." },
+        { "id": "bh-r13", "author": "Ellen F.", "rating": 5, "date": "2026-07-07", "text": "Upfront pricing on the website meant I knew the cost before booking. That alone is why I picked them over two other handymen." },
+        { "id": "bh-r14", "author": "Raj N.", "rating": 5, "date": "2026-08-29", "text": "Installed a new storm door and replaced both deadbolts. On time, tidy, and the doors finally close without slamming." },
+        { "id": "bh-r15", "author": "Holly B.", "rating": 2, "date": "2026-03-14", "text": "Faucet started dripping again a week later. They did come back and fix it free, but I had to take another morning off work." },
+        { "id": "bh-r16", "author": "Steve A.", "rating": 5, "date": "2026-10-19", "text": "Text updates the whole way: on my way, arriving in 10, job done with photos. I was at work and never had to wonder what was happening." },
+        { "id": "bh-r17", "author": "Monica Y.", "rating": 5, "date": "2026-06-02", "text": "Hung twelve picture frames and a heavy mirror on plaster walls without a single crack. Used a laser level, everything perfectly straight." },
+        { "id": "bh-r18", "author": "Darnell J.", "rating": 5, "date": "2026-09-09", "text": "Gate had been dragging on the ground for two summers. Rehung it and replaced the latch in under an hour. Very reasonable." },
+        { "id": "bh-r19", "author": "Fiona C.", "rating": 5, "date": "2026-05-05", "text": "Selling our house and needed a punch list done before listing. They knocked out every item from the inspection report in two days." },
+        { "id": "bh-r20", "author": "Paul H.", "rating": 4, "date": "2026-10-23", "text": "Solid drywall patch on the ceiling. Paint was a slightly different white, he left the can so we could touch it up ourselves." },
+        { "id": "bh-r21", "author": "Grace L.", "rating": 5, "date": "2026-08-14", "text": "Second time using Birchline. Remembered our house and the quirky old doors. Feels like having a handyman in the family." },
+        { "id": "bh-r22", "author": "Omar Z.", "rating": 5, "date": "2026-09-21", "text": "Leak under the kitchen sink on a Saturday. They came Saturday evening and didn't charge a weekend premium." }
+      ],
+      "posts": [
+        { "id": "bh-p01", "date": "2026-09-05", "text": "Before and after: a doorknob-sized hole in a hallway wall, patched, textured and painted in one visit." },
+        { "id": "bh-p02", "date": "2026-08-12", "text": "Honey-do day recap: 11 jobs, 1 day, 1 flat rate. Tell us your list and we'll tell you if it fits in a day." },
+        { "id": "bh-p03", "date": "2026-07-01", "text": "Fourth of July hours: we're closed on the 4th, back on the 5th. Leaks don't take holidays so text us if it's urgent." },
+        { "id": "bh-p04", "date": "2026-10-02", "text": "Fall checklist: tighten railings, check gate latches, re-caulk windows before the first freeze." }
+      ]
+    },
+    {
+      "id": "cc",
+      "name": "Clearwater Home Cleaning",
+      "trade": "house cleaning",
+      "city": "Maple Hollow",
+      "phone": "(555) 010-0177",
+      "brand": { "primary": "#14506b", "accent": "#7fd1c7", "tone": "warm, calm, reassuring" },
+      "services": [
+        { "id": "cc-s1", "name": "Recurring cleaning", "text": "Recurring cleaning: weekly, every two weeks or monthly, same cleaner each visit where possible." },
+        { "id": "cc-s2", "name": "Deep cleaning", "text": "Deep cleaning: baseboards, inside cabinets, behind appliances, grout scrubbing, ceiling fans and vents." },
+        { "id": "cc-s3", "name": "Move-out cleaning", "text": "Move-out and move-in cleaning: empty-home clean to help get a deposit back or welcome a new tenant." },
+        { "id": "cc-s4", "name": "Post-construction cleaning", "text": "Post-construction cleaning: removing fine dust, paint specks and debris after a remodel." },
+        { "id": "cc-s5", "name": "Eco-friendly products", "text": "Eco-friendly option: plant-based, fragrance-free products that are safe around kids and pets." }
+      ],
+      "reviews": [
+        { "id": "cc-r01", "author": "Jessica H.", "rating": 5, "date": "2026-09-12", "text": "We've had the same cleaner, Rosa, every other Friday for a year. She knows exactly how we like things and our dog adores her." },
+        { "id": "cc-r02", "author": "Mark E.", "rating": 5, "date": "2026-08-30", "text": "Move-out clean on our apartment and we got the full deposit back. The landlord said it was cleaner than when we moved in." },
+        { "id": "cc-r03", "author": "Aisha K.", "rating": 5, "date": "2026-07-19", "text": "I have a newborn and asthma, so I asked for the fragrance-free products. No headache, no smell, and the bathroom sparkled." },
+        { "id": "cc-r04", "author": "Ron B.", "rating": 4, "date": "2026-06-25", "text": "Very thorough deep clean. Took longer than estimated so the final price was a bit higher, but they called to ask before going over." },
+        { "id": "cc-r05", "author": "Linda S.", "rating": 5, "date": "2026-10-08", "text": "After our kitchen remodel there was drywall dust on every surface of the house. Two cleaners spent a full day and it was finally gone." },
+        { "id": "cc-r06", "author": "Chris P.", "rating": 5, "date": "2026-09-01", "text": "Booked online in two minutes, got a confirmation text, and they arrived right on time. Easiest service I've ever hired." },
+        { "id": "cc-r07", "author": "Tanya W.", "rating": 3, "date": "2026-05-16", "text": "First cleaner missed the baseboards and the top of the fridge. I mentioned it and they sent someone back the next day to redo it." },
+        { "id": "cc-r08", "author": "Hector M.", "rating": 5, "date": "2026-08-07", "text": "Working two jobs and coming home to a clean house every other week is life changing. Worth every penny." },
+        { "id": "cc-r09", "author": "Beth A.", "rating": 5, "date": "2026-07-27", "text": "The grout in our shower was grey for years. After the deep clean it was white again. I didn't know that was possible." },
+        { "id": "cc-r10", "author": "Will T.", "rating": 5, "date": "2026-10-15", "text": "Trustworthy. We give them a door code and leave for work, never a single thing out of place in two years." },
+        { "id": "cc-r11", "author": "Megan R.", "rating": 4, "date": "2026-06-09", "text": "Great clean, but a different cleaner came twice when Rosa was on vacation. Still good, just not quite as detailed." },
+        { "id": "cc-r12", "author": "Sam Y.", "rating": 5, "date": "2026-09-23", "text": "Cleaned behind the stove and fridge, which I'm sure hadn't been done since we bought the place. Found three lost toys." },
+        { "id": "cc-r13", "author": "Diane O.", "rating": 5, "date": "2026-08-18", "text": "Clear price per visit, no surprise fees, and they don't lock you into a contract. Paused for a month while we travelled, no problem." },
+        { "id": "cc-r14", "author": "Victor L.", "rating": 2, "date": "2026-04-11", "text": "Arrived an hour late with no message. The cleaning itself was good, but I had to rearrange my afternoon." },
+        { "id": "cc-r15", "author": "Ruth N.", "rating": 5, "date": "2026-10-20", "text": "Pet hair everywhere from two huskies. They brought a special vacuum and the couch looked new." },
+        { "id": "cc-r16", "author": "Isaac F.", "rating": 5, "date": "2026-07-03", "text": "Listed our house for sale and they did a move-out clean the day before photos. Realtor said the house showed beautifully." },
+        { "id": "cc-r17", "author": "Karen D.", "rating": 5, "date": "2026-09-30", "text": "My elderly mother has them weekly. They're patient, kind, and let me know if anything seems off with her. That peace of mind matters." },
+        { "id": "cc-r18", "author": "Josh G.", "rating": 5, "date": "2026-10-26", "text": "Ceiling fans, vents, window sills, all spotless. The house smells like nothing, which is exactly what I wanted." }
+      ],
+      "posts": [
+        { "id": "cc-p01", "date": "2026-09-14", "text": "Grout before and after: same shower, one deep clean, no harsh bleach." },
+        { "id": "cc-p02", "date": "2026-08-01", "text": "Moving out this month? Book a move-out clean and we'll use the landlord's checklist." },
+        { "id": "cc-p03", "date": "2026-10-10", "text": "Meet Rosa: six years with Clearwater, recurring clients in Maple Hollow, and a soft spot for every dog she meets." }
+      ]
+    },
+    {
+      "id": "sg",
+      "name": "Summit Gutters & Roofing",
+      "trade": "gutters and roofing",
+      "city": "Cedar Ridge",
+      "phone": "(555) 010-0119",
+      "brand": { "primary": "#2b2d42", "accent": "#ef8354", "tone": "confident, direct, safety-minded" },
+      "services": [
+        { "id": "sg-s1", "name": "Gutter cleaning", "text": "Gutter cleaning: full clean-out, downspout flush, before and after photos of every run." },
+        { "id": "sg-s2", "name": "Gutter guards", "text": "Gutter guard installation: micro-mesh guards that keep leaves out, with a no-clog warranty." },
+        { "id": "sg-s3", "name": "Seamless gutters", "text": "Seamless gutter installation: aluminum gutters formed on site to fit your house, in 20 colours." },
+        { "id": "sg-s4", "name": "Roof repair", "text": "Roof repair: missing shingles, flashing leaks, storm damage, with a free inspection and photo report." },
+        { "id": "sg-s5", "name": "Storm damage inspection", "text": "Storm damage inspection: free roof check after hail or wind, documentation to help with insurance claims." }
+      ],
+      "reviews": [
+        { "id": "sg-r01", "author": "Frank R.", "rating": 5, "date": "2026-10-28", "text": "Gutters were overflowing every time it rained. They cleaned all of them and sent before and after photos since I couldn't see the roof myself." },
+        { "id": "sg-r02", "author": "Patricia L.", "rating": 5, "date": "2026-07-22", "text": "After the July hail storm they inspected the roof for free, documented everything with photos and our insurance approved the claim with no back and forth." },
+        { "id": "sg-r03", "author": "Doug S.", "rating": 5, "date": "2026-09-17", "text": "Installed gutter guards last fall. Not a single clog this year even with the three oak trees over the house. I used to climb the ladder four times a season." },
+        { "id": "sg-r04", "author": "Amanda T.", "rating": 4, "date": "2026-08-10", "text": "Seamless gutters look great and match the trim. Install got pushed two days because of rain, which is fair." },
+        { "id": "sg-r05", "author": "Jorge C.", "rating": 5, "date": "2026-06-30", "text": "Leak over the kitchen came from bad flashing around the chimney. Found it in fifteen minutes when another company wanted to replace the whole roof." },
+        { "id": "sg-r06", "author": "Helen W.", "rating": 5, "date": "2026-10-05", "text": "Crew wore harnesses and set ladders properly. As a nurse I notice safety, and they took it seriously." },
+        { "id": "sg-r07", "author": "Ben K.", "rating": 3, "date": "2026-05-19", "text": "Gutter cleaning was fine but they left some leaf debris in the flower beds. Came back to clean it up when I called." },
+        { "id": "sg-r08", "author": "Cynthia J.", "rating": 5, "date": "2026-09-08", "text": "Honest. Told me my roof has at least eight good years left and only replaced a few missing shingles. Could easily have sold me a new roof." },
+        { "id": "sg-r09", "author": "Lou M.", "rating": 5, "date": "2026-10-12", "text": "Called after the windstorm with water coming through the ceiling. They tarped the roof that same night and fixed it two days later." },
+        { "id": "sg-r10", "author": "Rebecca A.", "rating": 5, "date": "2026-08-25", "text": "Quote was itemized and clear, and the final invoice matched it exactly. No surprises." },
+        { "id": "sg-r11", "author": "Gordon P.", "rating": 2, "date": "2026-04-28", "text": "Hard to reach by phone during spring storm season. Work was good once they came out, but it took a week." },
+        { "id": "sg-r12", "author": "Yvonne E.", "rating": 5, "date": "2026-07-09", "text": "Downspouts were dumping water against the foundation. They extended and rerouted them and our basement has been dry ever since." },
+        { "id": "sg-r13", "author": "Tim H.", "rating": 5, "date": "2026-09-26", "text": "Booked the gutter cleaning online for a Saturday. In and out in under two hours, cleaned up every leaf off the lawn." },
+        { "id": "sg-r14", "author": "Nadia B.", "rating": 5, "date": "2026-10-18", "text": "They explained the warranty on the guards in plain English and put it in writing. If it clogs they come clean it free." }
+      ],
+      "posts": [
+        { "id": "sg-p01", "date": "2026-10-01", "text": "Leaf season is here. One clogged downspout can send hundreds of gallons against your foundation in a single storm." },
+        { "id": "sg-p02", "date": "2026-07-20", "text": "Hail last night? We're doing free roof inspections in Cedar Ridge all week, with a photo report for your insurer." },
+        { "id": "sg-p03", "date": "2026-09-03", "text": "Safety first: every Summit crew member is harness-certified, and every ladder is tied off. No exceptions." }
+      ]
+    }
+  ]
+}

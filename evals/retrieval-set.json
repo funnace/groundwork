@@ -1,0 +1,30 @@
+{
+  "_note": "Hand-labelled. 'type' says what the query tests: paraphrase (no shared words with the answer) or exact (rare term an embedding may blur).",
+  "queries": [
+    { "business": "bh", "type": "paraphrase", "q": "they came out the same day I called", "relevant": ["bh-r01", "bh-r10", "bh-r22"] },
+    { "business": "bh", "type": "paraphrase", "q": "no hidden costs, bill matched the estimate", "relevant": ["bh-r02", "bh-r13", "bh-r10"] },
+    { "business": "bh", "type": "paraphrase", "q": "left the house spotless after the job", "relevant": ["bh-r06", "bh-r14"] },
+    { "business": "bh", "type": "paraphrase", "q": "felt safe letting him into my home", "relevant": ["bh-r09", "bh-r21"] },
+    { "business": "bh", "type": "paraphrase", "q": "kept me informed while I was away at the office", "relevant": ["bh-r16", "bh-r09"] },
+    { "business": "bh", "type": "paraphrase", "q": "did not try to upsell me on a bigger job", "relevant": ["bh-r12", "bh-r10"] },
+    { "business": "bh", "type": "exact", "q": "orange peel texture", "relevant": ["bh-r08"] },
+    { "business": "bh", "type": "exact", "q": "flapper", "relevant": ["bh-r05"] },
+    { "business": "bh", "type": "exact", "q": "laser level plaster", "relevant": ["bh-r17"] },
+    { "business": "bh", "type": "exact", "q": "inspection report punch list", "relevant": ["bh-r19"] },
+    { "business": "cc", "type": "paraphrase", "q": "got our security deposit back", "relevant": ["cc-r02"] },
+    { "business": "cc", "type": "paraphrase", "q": "safe for allergies, no strong chemical smell", "relevant": ["cc-r03", "cc-r18"] },
+    { "business": "cc", "type": "paraphrase", "q": "same person comes every time", "relevant": ["cc-r01", "cc-r11"] },
+    { "business": "cc", "type": "paraphrase", "q": "I trust them alone in the house", "relevant": ["cc-r10", "cc-r17"] },
+    { "business": "cc", "type": "paraphrase", "q": "dust everywhere after renovation", "relevant": ["cc-r05"] },
+    { "business": "cc", "type": "paraphrase", "q": "no long-term commitment required", "relevant": ["cc-r13"] },
+    { "business": "cc", "type": "exact", "q": "grout", "relevant": ["cc-r09"] },
+    { "business": "cc", "type": "exact", "q": "huskies", "relevant": ["cc-r15"] },
+    { "business": "sg", "type": "paraphrase", "q": "helped with my insurance claim", "relevant": ["sg-r02"] },
+    { "business": "sg", "type": "paraphrase", "q": "never have to climb a ladder to clear leaves again", "relevant": ["sg-r03"] },
+    { "business": "sg", "type": "paraphrase", "q": "emergency response at night after a storm", "relevant": ["sg-r09"] },
+    { "business": "sg", "type": "paraphrase", "q": "they told me I didn't need a new roof", "relevant": ["sg-r08", "sg-r05"] },
+    { "business": "sg", "type": "paraphrase", "q": "basement flooding stopped", "relevant": ["sg-r12"] },
+    { "business": "sg", "type": "exact", "q": "flashing chimney", "relevant": ["sg-r05"] },
+    { "business": "sg", "type": "exact", "q": "harnesses", "relevant": ["sg-r06"] }
+  ]
+}
